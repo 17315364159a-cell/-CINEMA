@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FilmFreeway 电影节数据库 · 认证/精选/长尾</title>
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<header>
+<h1>FilmFreeway 电影节数据库 · 认证 / 精选 / 长尾</h1>
+<p>数据来源:官方 curated 精选清单(奥斯卡/BAFTA/欧洲电影奖/加拿大银幕奖资格 · FIAPF A类 · 电影联盟 · Gold · Most Popular · Trending 等) + 主目录热门收录 + 大节平行单元(独立条目) · 共 <b id="total"></b> 条 · 点「详情」看华语/亚洲战绩、评选机制与简介；在「全部等级」里选择「平行单元」可查看全部单元</p>
+<p class="downloads">数据快照 · 2026-10-12　<a href="downloads/festivals.csv" download>下载 CSV</a>　<a href="downloads/festivals.xlsx" download>下载 Excel</a></p>
+</header>
+<div class="wrap">
+<div class="tools">
+<input type="search" id="q" aria-label="搜索电影节" placeholder="搜索中文名 / 英文名 / 国家 / 城市 / 标签 / 战绩…">
+<select id="ftype" aria-label="长短片类型"><option value="">全部长短</option><option value="短片">短片</option><option value="长片·综合">长片·综合</option></select>
+<select id="dur" aria-label="片长"><option value="">全部片长</option><option value="20内">20分钟以内</option><option value="30内">30分钟以内</option><option value="40内">40分钟以内</option><option value="60内">60分钟以内</option><option value="60上">60分钟以上</option></select>
+<select id="tier" aria-label="等级"><option value="">全部等级</option></select>
+<select id="tag" aria-label="题材标签"><option value="">全部题材标签</option></select>
+<select id="region" aria-label="地区"><option value="">全部大区</option></select>
+<select id="shady" aria-label="新小节展标记"><option value="">含疑似</option><option value="only">只看疑似(新/小)</option><option value="hide">排除疑似</option></select>
+<div class="stat">结果 <b id="cnt">0</b> 条</div>
+</div>
+<table id="tbl"><thead><tr>
+<th></th><th data-k="zh">节展</th><th data-k="ftype">长短</th><th data-k="tier_rank">等级</th>
+<th data-k="tags" class="hide-s">题材标签</th><th data-k="country" class="hide-s">地点</th>
+<th data-k="years">届数</th><th data-k="score">评分</th><th data-k="ddl" class="hide-s">投递时间点</th><th data-k="dates" class="hide-s">举办时间</th><th></th>
+</tr></thead><tbody></tbody></table>
+</div>
+<footer>说明:①「平行单元」为戛纳/威尼斯/柏林等大节的旗下单元,单列成条并注明隶属(标注"不经FF报名"的说明该单元不走 FilmFreeway);②「华语/亚洲片战绩」「评选机制」为人工整理,仅供参考,投递细节以官方规则为准;③「目录收录·未精选」为 FilmFreeway 主目录收录但未入选任何官方精选清单的节展,其中届数≤4或未知者标记疑似;④「举办时间」来自平台页面显示的下一届日期或年度规律,每年会变化,建议每年更新;⑤节展头像为自动生成标识,FilmFreeway 图片资源受保护无法批量获取,点击链接可看官方 logo。</footer>
+<script src="data/festivals.js"></script>
+<script src="assets/app.js"></script></body></html>

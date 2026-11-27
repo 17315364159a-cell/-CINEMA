@@ -1,0 +1,6 @@
+.DS_Store
+__MACOSX/
+*.bak
+__pycache__/
+.env
+.env.*
